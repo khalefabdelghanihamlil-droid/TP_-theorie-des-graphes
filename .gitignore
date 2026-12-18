@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+build/
+bin/
+cmake-build-*/
+.DS_Store
+*.png
+venv/
+.env
